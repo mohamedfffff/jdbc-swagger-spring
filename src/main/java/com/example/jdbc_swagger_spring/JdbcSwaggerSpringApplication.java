@@ -8,6 +8,7 @@ public class JdbcSwaggerSpringApplication {
 
 	public static void main(String[] args) {
 		SpringApplication.run(JdbcSwaggerSpringApplication.class, args);
+		System.out.println("server started at port 8080");
 	}
 
 }
